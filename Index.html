@@ -25,6 +25,8 @@
                         ember: '#D95D39',
                         'ember-dark': '#B84725',
                         gold: '#E5A93C',
+                        sand: '#C29B6B',
+                        'sand-dark': '#A67F50',
                         cream: '#F7F3EE',
                         surface: '#1E1916',
                         'surface-light': '#29221E',
@@ -155,7 +157,7 @@
             <div class="flex items-center gap-4">
                 <span class="flex items-center gap-1.5">
                     <i class="fa-solid fa-location-dot text-ember"></i>
-                    <span>73 Park Road, Willows, Bloemfontein</span>
+                    <span>80A Kellner Street, Bloemfontein, Free State, 9301</span>
                 </span>
                 <span class="hidden md:flex items-center gap-1.5">
                     <span class="w-2 h-2 rounded-full bg-whatsapp animate-pulse"></span>
@@ -179,19 +181,19 @@
     <header id="navbar" class="sticky top-0 z-40 bg-charcoal/95 backdrop-blur-md border-b border-white/10 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <!-- Brand Logo / Emblem -->
-                <a href="#" class="flex items-center gap-3 group">
-                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-ember to-gold flex items-center justify-center text-charcoal shadow-lg group-hover:scale-105 transition-transform">
-                        <i class="fa-solid fa-fire-flame-curved text-xl"></i>
-                    </div>
-                    <div>
-                        <span class="text-2xl font-bold tracking-tight text-cream block leading-none">
-                            <span class="font-bauhaus-afro text-[27px] font-normal">afro</span> <span class="font-display text-gold">BRAAI</span>
-                        </span>
-                        <span class="text-[11px] uppercase tracking-[0.2em] text-cream/60 block mt-1">
-                            Willows • Bloemfontein
-                        </span>
-                    </div>
+                <!-- Brand Logo / New 'afro' Geometric Wordmark -->
+                <a href="#" class="flex items-center group" aria-label="Afro Home">
+                    <!-- Custom SVG matching Designer.png (bolder white geometric 'afro' with solid 'o' on transparent background) -->
+                    <svg class="h-10 w-auto group-hover:scale-105 transition-transform" viewBox="0 0 216 90" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="afro">
+                        <!-- 'a' -->
+                        <path d="M35 28C17.88 28 4 41.88 4 59C4 76.12 17.88 90 35 90V72C27.82 72 22 66.18 22 59C22 51.82 27.82 46 35 46C42.18 46 48 51.82 48 59V88H66V59C66 41.88 52.12 28 35 28Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" transform="translate(2 -3)"/>
+                        <!-- 'f' -->
+                        <path d="M104 4C84 4 72 17 72 37V88H92V60H107V43H92V38C92 29 96.5 24 104 24H108V4H104Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" transform="translate(2 -3)"/>
+                        <!-- 'r' -->
+                        <path d="M114 28V88H134V57C134 49 138 45 144 45H146V28H137C126 28 118 32 114 40V28Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" transform="translate(2 -3)"/>
+                        <!-- 'o' (solid circle) -->
+                        <circle cx="179" cy="55" r="30.5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5"/>
+                    </svg>
                 </a>
 
                 <!-- Desktop Navigation Links -->
@@ -213,7 +215,7 @@
                     </button>
 
                     <!-- Direct WhatsApp CTA -->
-                    <a href="https://wa.me/27817454838?text=Hello%20Afro%20Braai%20Willows!%20I'd%20like%20to%20place%20an%20order%20or%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsapp-dark text-charcoal font-bold text-sm px-4 py-2.5 rounded-xl transition shadow-lg">
+                    <a href="https://wa.me/27817454838?text=Hello%20Afro%20Braai%20Bloemfontein!%20I'd%20like%20to%20place%20an%20order%20or%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsapp-dark text-charcoal font-bold text-sm px-4 py-2.5 rounded-xl transition shadow-lg">
                         <i class="fa-brands fa-whatsapp text-lg"></i>
                         <span>WhatsApp Us</span>
                     </a>
@@ -251,7 +253,7 @@
                 <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-surface/90 border border-gold/30 backdrop-blur-sm">
                     <span class="w-2.5 h-2.5 rounded-full bg-ember animate-ping"></span>
                     <span class="text-xs sm:text-sm font-semibold tracking-wide text-gold uppercase">
-                        Willows' Premier Shisa Nyama & Lounge • Open 24/7
+                        Bloemfontein's Premier Shisa Nyama & Lounge • Open 24/7
                     </span>
                 </div>
 
@@ -261,7 +263,7 @@
                 </h1>
 
                 <p class="text-base sm:text-xl text-cream/80 max-w-2xl leading-relaxed">
-                    Gather under our warm string-lit courtyard canopy at <strong class="text-cream">73 Park Road, Willows</strong>. Savor sizzling T-bones, smoky boerewors, traditional pap & chakalaka, signature cocktails, and vibrant local DJ sets day and night.
+                    Gather under our warm string-lit courtyard canopy at <strong class="text-cream">80A Kellner Street, Bloemfontein</strong>. Savor sizzling T-bones, potjiekos, mixed grills, pasta, breakfast favorites, signature cocktails, and vibrant local DJ sets day and night.
                 </p>
 
                 <!-- Hero CTA Buttons -->
@@ -283,16 +285,8 @@
                 <!-- Quick Highlights -->
                 <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-xl">
                     <div>
-                        <p class="font-display text-2xl sm:text-3xl font-bold text-gold">24/7</p>
-                        <p class="text-xs sm:text-sm text-cream/70">Day & Late-Night Grill</p>
-                    </div>
-                    <div>
-                        <p class="font-display text-2xl sm:text-3xl font-bold text-ember">100%</p>
-                        <p class="text-xs sm:text-sm text-cream/70">Open-Flame Shisa Nyama</p>
-                    </div>
-                    <div>
-                        <p class="font-display text-2xl sm:text-3xl font-bold text-cream">Willows</p>
-                        <p class="text-xs sm:text-sm text-cream/70">Heart of Bloemfontein</p>
+                        <p class="font-display text-2xl sm:text-3xl font-bold text-cream">9301</p>
+                        <p class="text-xs sm:text-sm text-cream/70">80A Kellner Street</p>
                     </div>
                 </div>
             </div>
@@ -301,21 +295,21 @@
             <div class="lg:col-span-4 hidden lg:block">
                 <div class="bg-surface/90 backdrop-blur-md border border-gold/25 rounded-3xl p-6 shadow-2xl space-y-5 relative overflow-hidden">
                     <div class="relative h-56 rounded-2xl overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Flame grilled ribs and steaks at Afro Braai" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Mixed Grill Platter for 2 at Afro Braai" class="w-full h-full object-cover">
                         <div class="absolute top-3 right-3 bg-charcoal/85 backdrop-blur-sm text-gold text-xs font-bold px-3 py-1.5 rounded-full border border-gold/30">
                             <i class="fa-solid fa-fire mr-1"></i> House Special
                         </div>
                     </div>
                     <div>
                         <div class="flex justify-between items-start">
-                            <h3 class="font-display text-xl font-bold text-cream">Ultimate Shisa Nyama Platter</h3>
-                            <span class="text-gold font-bold text-lg">R340</span>
+                            <h3 class="font-display text-xl font-bold text-cream">Mixed Grill Platter for 2</h3>
+                            <span class="text-gold font-bold text-lg">R450</span>
                         </div>
                         <p class="text-sm text-cream/70 mt-1.5">
-                            Flame-grilled T-bone, beef chuck, spicy boerewors, peri-peri wings, creamy pap, chakalaka & roosterkoek.
+                            Juicy pork chops, tender beef chops, succulent ribs, smoky sausage & chicken wings with 2 starches and 2 veg sides.
                         </p>
                     </div>
-                    <button onclick="addToCart('Ultimate Shisa Nyama Platter (For 4)', 340)" class="w-full py-3 rounded-xl bg-gold hover:bg-amber-400 text-charcoal font-bold text-sm transition flex items-center justify-center gap-2">
+                    <button onclick="addToCart('Mixed Grill Platter for 2', 450)" class="w-full py-3 rounded-xl bg-gold hover:bg-amber-400 text-charcoal font-bold text-sm transition flex items-center justify-center gap-2">
                         <i class="fa-solid fa-plus"></i>
                         <span>Add Platter to WhatsApp Order</span>
                     </button>
@@ -357,7 +351,7 @@
                     Where Bloemfontein Gathers for Fire, Flavor & Ubuntu.
                 </h2>
                 <p class="text-cream/80 text-base sm:text-lg leading-relaxed">
-                    Nestled in the vibrant heart of <strong class="text-gold">Willows, Bloemfontein</strong> (73 Park Road, steps from Second Ave), <strong>Afro Braai</strong> brings together the beloved South African tradition of <em>Shisa Nyama</em> with a laid-back, modern outdoor lounge atmosphere.
+                    Nestled in the vibrant heart of <strong class="text-gold">Bloemfontein</strong> (80A Kellner Street, Free State, 9301), <strong>Afro Braai</strong> brings together the beloved South African tradition of <em>Shisa Nyama</em> with a laid-back, modern outdoor lounge atmosphere.
                 </p>
                 <p class="text-cream/75 text-base leading-relaxed">
                     Whether you're stopping by for a hearty lunch platter, celebrating a birthday under our fairy-lit courtyard canopy, or craving late-night flame-grilled perfection after a night out, our fire is always burning.
@@ -391,30 +385,48 @@
     <section id="menu" class="py-20 sm:py-28 bg-surface/60 border-y border-white/10 px-4 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto">
             <!-- Section Header -->
-            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
-                <span class="text-gold font-bold tracking-widest uppercase text-xs sm:text-sm">From The Grill & Kitchen</span>
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-10">
+                <span class="text-gold font-bold tracking-widest uppercase text-xs sm:text-sm">From The Grill, Potjie & Bar</span>
                 <h2 class="font-display text-3xl sm:text-5xl font-bold text-cream">Afro Braai Menu</h2>
                 <p class="text-cream/75 text-base sm:text-lg">
-                    Tap <strong class="text-gold">"+ Add to Order"</strong> on any item to build your takeaway or table pre-order and send it directly to our kitchen on WhatsApp (<span class="text-whatsapp font-medium">+27 81 745 4838</span>).
+                    Tap <strong class="text-gold">"+ Add to Order"</strong> on any item to build your Collection or Delivery order and send it directly to our kitchen on WhatsApp (<span class="text-whatsapp font-medium">+27 81 745 4838</span>).
                 </p>
             </div>
 
             <!-- Category Tabs -->
-            <div class="flex flex-wrap justify-center gap-3 mb-12" role="tablist">
-                <button onclick="filterMenu('platters')" id="tab-platters" class="menu-tab active px-6 py-3 rounded-2xl font-bold text-sm transition bg-ember text-white shadow-lg">
-                    <i class="fa-solid fa-drumstick-bite mr-2"></i>Braai Platters & Meats
+            <div class="flex flex-wrap justify-center gap-2.5 mb-12" role="tablist">
+                <button onclick="filterMenu('pasta')" id="tab-pasta" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-ember text-white shadow-lg">
+                    <i class="fa-solid fa-utensils mr-1.5"></i>Pasta
                 </button>
-                <button onclick="filterMenu('sides')" id="tab-sides" class="menu-tab px-6 py-3 rounded-2xl font-bold text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
-                    <i class="fa-solid fa-bowl-rice mr-2"></i>Traditional Sides
+                <button onclick="filterMenu('flames')" id="tab-flames" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
+                    <i class="fa-solid fa-fire mr-1.5"></i>Flames
                 </button>
-                <button onclick="filterMenu('drinks')" id="tab-drinks" class="menu-tab px-6 py-3 rounded-2xl font-bold text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
-                    <i class="fa-solid fa-champagne-glasses mr-2"></i>Cocktails & Drinks
+                <button onclick="filterMenu('mains')" id="tab-mains" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
+                    <i class="fa-solid fa-drumstick-bite mr-1.5"></i>Mains & Mixed Grills
+                </button>
+                <button onclick="filterMenu('breakfast')" id="tab-breakfast" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
+                    <i class="fa-solid fa-egg mr-1.5"></i>Breakfast
+                </button>
+                <button onclick="filterMenu('potjiekos')" id="tab-potjiekos" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
+                    <i class="fa-solid fa-fire-burner mr-1.5"></i>Potjiekos
+                </button>
+                <button onclick="filterMenu('drinks')" id="tab-drinks" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
+                    <i class="fa-solid fa-mug-hot mr-1.5"></i>Drinks & Mixers
+                </button>
+                <button onclick="filterMenu('cocktails')" id="tab-cocktails" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
+                    <i class="fa-solid fa-martini-glass-citrus mr-1.5"></i>Cocktails & Mocktails
+                </button>
+                <button onclick="filterMenu('ciders')" id="tab-ciders" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
+                    <i class="fa-solid fa-beer-mug-empty mr-1.5"></i>Ciders, Beers & Wines
+                </button>
+                <button onclick="filterMenu('spirits')" id="tab-spirits" class="menu-tab px-4 py-2.5 rounded-2xl font-bold text-xs sm:text-sm transition bg-surface-light text-cream/80 hover:text-white border border-white/10">
+                    <i class="fa-solid fa-whiskey-glass mr-1.5"></i>Spirits & Shots
                 </button>
             </div>
 
             <!-- Dynamic Menu Grid -->
-            <div id="menu-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Menu items injected via JavaScript -->
+            <div id="menu-grid" class="space-y-10">
+                <!-- Menu sections injected via JavaScript -->
             </div>
 
             <!-- Bottom Menu Action Banner -->
@@ -644,6 +656,14 @@
             </div>
 
             <div class="bg-charcoal border border-gold/25 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <!-- Reservation Rules Notice -->
+                <div class="mb-6 bg-gold/10 border border-gold/35 rounded-2xl p-4 flex items-start gap-3">
+                    <i class="fa-solid fa-calendar-day text-gold mt-0.5 text-lg"></i>
+                    <p class="text-xs sm:text-sm text-cream/90 leading-relaxed">
+                        <strong class="text-gold">Reservation Policy:</strong> Reservations must be made <strong>at least 1 day in advance</strong> and are only available <strong>Monday – Thursday</strong> (no Friday or weekend reservations).
+                    </p>
+                </div>
+
                 <!-- Reservation Form -->
                 <form id="reservation-form" onsubmit="handleReservationSubmit(event)" class="space-y-6">
                     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -673,8 +693,11 @@
 
                         <!-- Date -->
                         <div>
-                            <label for="res-date" class="block text-xs font-bold uppercase tracking-wider text-cream/80 mb-2">Preferred Date *</label>
-                            <input type="date" id="res-date" required class="w-full px-4 py-3.5 rounded-xl bg-surface border border-white/15 text-cream focus:outline-none focus:border-gold transition">
+                            <label for="res-date" class="block text-xs font-bold uppercase tracking-wider text-cream/80 mb-2">Preferred Date (Mon – Thu) *</label>
+                            <input type="date" id="res-date" required onchange="validateReservationDate()" class="w-full px-4 py-3.5 rounded-xl bg-surface border border-white/15 text-cream focus:outline-none focus:border-gold transition">
+                            <p id="res-date-error" class="hidden text-xs text-ember font-semibold mt-1.5">
+                                <i class="fa-solid fa-circle-exclamation mr-1"></i><span>Invalid date.</span>
+                            </p>
                         </div>
 
                         <!-- Time -->
@@ -729,7 +752,7 @@
                                     <i class="fa-solid fa-circle-check"></i> Reservation Pass Ready
                                 </span>
                                 <h3 class="font-display text-2xl sm:text-3xl font-bold text-cream mt-2">Afro Braai VIP Table Pass</h3>
-                                <p class="text-xs text-cream/60 mt-1">73 Park Road, Willows, Bloemfontein</p>
+                                <p class="text-xs text-cream/60 mt-1">80A Kellner Street, Bloemfontein, 9301</p>
                             </div>
                             <div class="text-left sm:text-right">
                                 <span class="text-xs uppercase tracking-wider text-cream/60 block">Booking Reference</span>
@@ -788,7 +811,7 @@
                     <span class="text-ember font-bold tracking-widest uppercase text-xs">Find Us in Bloemfontein</span>
                     <h2 class="font-display text-3xl sm:text-4xl font-bold text-cream">Visit Afro Braai</h2>
                     <p class="text-cream/75 text-sm sm:text-base">
-                        Conveniently located in Willows near Second Avenue & central Bloemfontein. Easy access for afternoon chills, group dinners, and late-night cravings.
+                        Conveniently located at 80A Kellner Street in central Bloemfontein. Easy access for afternoon chills, group dinners, and late-night cravings.
                     </p>
                 </div>
 
@@ -800,7 +823,7 @@
                         </div>
                         <div>
                             <h4 class="font-bold text-cream">Physical Address</h4>
-                            <p class="text-sm text-cream/80 mt-0.5">73 Park Road, Willows, Bloemfontein, 9320, Free State, South Africa</p>
+                            <p class="text-sm text-cream/80 mt-0.5">80A Kellner Street, Bloemfontein, Free State, 9301, South Africa</p>
                         </div>
                     </div>
 
@@ -840,7 +863,7 @@
                         <i class="fa-solid fa-phone text-gold"></i>
                         <span>Call Now</span>
                     </a>
-                    <a href="https://www.google.com/maps/search/?api=1&query=73+Park+Road+Willows+Bloemfontein+9320" target="_blank" rel="noopener noreferrer" class="sm:col-span-2 py-3.5 px-4 rounded-xl bg-ember hover:bg-ember-dark text-white font-bold text-sm text-center transition flex items-center justify-center gap-2">
+                    <a href="https://www.google.com/maps/search/?api=1&query=80A+Kellner+Street+Bloemfontein+9301+South+Africa" target="_blank" rel="noopener noreferrer" class="sm:col-span-2 py-3.5 px-4 rounded-xl bg-ember hover:bg-ember-dark text-white font-bold text-sm text-center transition flex items-center justify-center gap-2">
                         <i class="fa-solid fa-diamond-turn-right"></i>
                         <span>Get Google Maps Directions</span>
                     </a>
@@ -850,8 +873,8 @@
             <!-- Interactive Embedded Map -->
             <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-white/10 min-h-[380px] shadow-2xl relative bg-surface">
                 <iframe 
-                    title="Afro Braai Location Map - 73 Park Road, Willows, Bloemfontein"
-                    src="https://maps.google.com/maps?q=73%20Park%20Rd,%20Willows,%20Bloemfontein,%209320&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    title="Afro Braai Location Map - 80A Kellner Street, Bloemfontein, 9301"
+                    src="https://maps.google.com/maps?q=80A%20Kellner%20Street,%20Bloemfontein,%209301,%20South%20Africa&t=&z=16&ie=UTF8&iwloc=&output=embed"
                     class="w-full h-full min-h-[380px] border-0 filter contrast-105"
                     loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade">
@@ -864,14 +887,21 @@
     <footer class="bg-surface border-t border-white/10 pt-14 pb-24 sm:pb-14 px-4 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
             <div class="space-y-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ember to-gold flex items-center justify-center text-charcoal">
-                        <i class="fa-solid fa-fire-flame-curved text-lg"></i>
-                    </div>
-                    <span class="font-display text-2xl font-bold text-cream">AFRO <span class="text-gold">BRAAI</span></span>
-                </div>
+                <a href="#" class="inline-flex items-center group" aria-label="Afro Home">
+                    <!-- Custom SVG matching Designer.png (bolder) -->
+                    <svg class="h-11 w-auto group-hover:scale-105 transition-transform" viewBox="0 0 216 90" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="afro">
+                        <!-- 'a' -->
+                        <path d="M35 28C17.88 28 4 41.88 4 59C4 76.12 17.88 90 35 90V72C27.82 72 22 66.18 22 59C22 51.82 27.82 46 35 46C42.18 46 48 51.82 48 59V88H66V59C66 41.88 52.12 28 35 28Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" transform="translate(2 -3)"/>
+                        <!-- 'f' -->
+                        <path d="M104 4C84 4 72 17 72 37V88H92V60H107V43H92V38C92 29 96.5 24 104 24H108V4H104Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" transform="translate(2 -3)"/>
+                        <!-- 'r' -->
+                        <path d="M114 28V88H134V57C134 49 138 45 144 45H146V28H137C126 28 118 32 114 40V28Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" transform="translate(2 -3)"/>
+                        <!-- 'o' (solid circle) -->
+                        <circle cx="179" cy="55" r="30.5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5"/>
+                    </svg>
+                </a>
                 <p class="text-sm text-cream/70 leading-relaxed">
-                    Traditional South African Shisa Nyama, outdoor courtyard dining, signature cocktails & soulful DJ rhythms in Willows, Bloemfontein.
+                    Traditional South African Shisa Nyama, outdoor courtyard dining, signature cocktails & soulful DJ rhythms in Bloemfontein.
                 </p>
             </div>
 
@@ -889,7 +919,7 @@
             <div>
                 <h4 class="font-bold text-cream mb-4">Contact & Location</h4>
                 <ul class="space-y-2.5 text-sm text-cream/70">
-                    <li><i class="fa-solid fa-location-dot text-ember mr-2"></i>73 Park Rd, Willows, Bloemfontein</li>
+                    <li><i class="fa-solid fa-location-dot text-ember mr-2"></i>80A Kellner Street, Bloemfontein, 9301</li>
                     <li><a href="tel:+27817454838" class="hover:text-gold transition"><i class="fa-solid fa-phone text-gold mr-2"></i>+27 81 745 4838</a></li>
                     <li><a href="https://wa.me/27817454838" target="_blank" rel="noopener noreferrer" class="hover:text-whatsapp transition"><i class="fa-brands fa-whatsapp text-whatsapp mr-2"></i>WhatsApp Direct Chat</a></li>
                 </ul>
@@ -903,7 +933,7 @@
         </div>
 
         <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-cream/50">
-            <p>&copy; <span id="current-year"></span> Afro Braai Willows, Bloemfontein. All rights reserved.</p>
+            <p>&copy; <span id="current-year"></span> Afro Braai Bloemfontein. All rights reserved.</p>
             <p>Crafted with fire & warmth in the Free State, South Africa.</p>
         </div>
     </footer>
@@ -918,40 +948,84 @@
     <div id="cart-drawer-backdrop" onclick="toggleCartDrawer()" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden transition-opacity"></div>
     <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-surface border-l border-white/15 z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl">
         <!-- Drawer Header -->
-        <!-- Order Type Reminder & Required Selector -->
+        <div class="px-6 py-4 bg-charcoal border-b border-white/10 flex items-center justify-between">
+            <h3 class="font-display text-xl font-bold text-cream flex items-center gap-2">
+                <i class="fa-solid fa-bag-shopping text-gold"></i>
+                <span>Your Order</span>
+            </h3>
+            <button onclick="toggleCartDrawer()" class="p-2 rounded-xl hover:bg-white/10 text-cream/80 hover:text-white transition" aria-label="Close Cart">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <!-- Fulfillment Type Selector (Collection vs Delivery ONLY) -->
         <div id="order-type-box" class="px-6 py-4 bg-charcoal/80 border-b border-gold/25 space-y-2.5 transition-all">
             <div class="flex items-center justify-between">
                 <span class="text-xs font-bold uppercase tracking-wider text-gold flex items-center gap-1.5">
                     <i class="fa-solid fa-bell text-ember"></i>
-                    <span>Please select Sit In or Collection *</span>
+                    <span>Select Collection or Delivery *</span>
                 </span>
                 <span id="order-type-status" class="text-[11px] font-semibold text-ember">Required</span>
             </div>
             <div class="grid grid-cols-2 gap-2.5">
-                <button type="button" onclick="setOrderType('Sit In (Dine-In)')" id="type-sitin" class="py-2.5 px-3 rounded-xl bg-surface-light hover:bg-white/10 text-cream/85 border border-white/15 font-bold text-xs transition flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-utensils"></i>
-                    <span>Sit In</span>
-                </button>
-                <button type="button" onclick="setOrderType('Collection (Takeaway)')" id="type-collection" class="py-2.5 px-3 rounded-xl bg-surface-light hover:bg-white/10 text-cream/85 border border-white/15 font-bold text-xs transition flex items-center justify-center gap-2">
+                <button type="button" onclick="setOrderType('Collection')" id="type-collection" class="py-2.5 px-3 rounded-xl bg-surface-light hover:bg-white/10 text-cream/85 border border-white/15 font-bold text-xs transition flex items-center justify-center gap-2">
                     <i class="fa-solid fa-bag-shopping"></i>
                     <span>Collection</span>
                 </button>
+                <button type="button" onclick="setOrderType('Delivery')" id="type-delivery" class="py-2.5 px-3 rounded-xl bg-surface-light hover:bg-white/10 text-cream/85 border border-white/15 font-bold text-xs transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <span>Delivery</span>
+                </button>
             </div>
+
+            <!-- Delivery Notice & Required Details (Shown when Delivery selected) -->
+            <div id="delivery-details-box" class="hidden pt-2 space-y-2.5 fade-in">
+                <div class="bg-gold/10 border border-gold/30 rounded-xl p-2.5 text-[11px] text-cream/90 leading-snug">
+                    <i class="fa-solid fa-truck-fast text-gold mr-1"></i>
+                    <strong>Delivery is R50 — FREE for orders over R500.</strong> Deliveries in Bloemfontein only.
+                </div>
+                <input type="tel" id="delivery-phone" placeholder="Your Phone Number * (e.g. 081 234 5678)" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-white/15 text-xs text-cream placeholder-cream/40 focus:outline-none focus:border-gold transition">
+                <textarea id="delivery-address" rows="2" placeholder="Full Bloemfontein Delivery Address * (Street, Suburb, Unit)" class="w-full px-3.5 py-2.5 rounded-xl bg-surface border border-white/15 text-xs text-cream placeholder-cream/40 focus:outline-none focus:border-gold transition resize-none"></textarea>
+            </div>
+
             <p id="order-type-warning" class="hidden text-xs text-ember font-semibold">
-                <i class="fa-solid fa-circle-exclamation mr-1"></i>Please choose either Sit In or Collection before sending your WhatsApp order!
+                <i class="fa-solid fa-circle-exclamation mr-1"></i><span>Please select Collection or Delivery before sending your order!</span>
             </p>
         </div>
 
-        <!-- Cart Items List -->
-        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
-            <!-- Injected via JS -->
+        <!-- Cart Items & Recommendations Scroll Area -->
+        <div class="flex-1 overflow-y-auto p-6 space-y-5">
+            <div id="cart-items-container" class="space-y-3">
+                <!-- Injected via JS -->
+            </div>
+
+            <!-- Recommended Add-Ons (Shown whenever cart has >= 1 item) -->
+            <div id="cart-recommendations" class="hidden pt-4 border-t border-white/10 space-y-3">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-gold flex items-center gap-1.5">
+                    <i class="fa-solid fa-sparkles text-ember"></i>
+                    <span>Recommended Add-Ons</span>
+                </h4>
+                <div id="recommendations-list" class="grid grid-cols-1 gap-2">
+                    <!-- Injected via JS -->
+                </div>
+            </div>
         </div>
 
         <!-- Drawer Footer & WhatsApp Dispatch -->
-        <div class="p-6 border-t border-white/10 bg-charcoal space-y-4">
-            <div class="flex justify-between items-center text-base">
-                <span class="text-cream/75">Estimated Total:</span>
-                <span id="cart-total" class="font-display text-2xl font-bold text-gold">R0</span>
+        <div class="p-6 border-t border-white/10 bg-charcoal space-y-3">
+            <div class="space-y-1.5 text-sm">
+                <div class="flex justify-between items-center text-cream/75">
+                    <span>Subtotal:</span>
+                    <span id="cart-subtotal" class="font-semibold text-cream">R0</span>
+                </div>
+                <div id="delivery-fee-row" class="hidden flex justify-between items-center text-cream/75">
+                    <span>Delivery Fee (Bloemfontein):</span>
+                    <span id="cart-delivery-fee" class="font-semibold text-gold">R50</span>
+                </div>
+                <div class="flex justify-between items-center pt-2 border-t border-white/10 text-base">
+                    <span class="text-cream font-semibold">Grand Total:</span>
+                    <span id="cart-total" class="font-display text-2xl font-bold text-gold">R0</span>
+                </div>
             </div>
             <button onclick="checkoutViaWhatsApp()" id="whatsapp-checkout-btn" class="w-full py-4 px-6 rounded-2xl bg-whatsapp hover:bg-whatsapp-dark disabled:opacity-40 disabled:cursor-not-allowed text-charcoal font-bold text-base transition flex items-center justify-center gap-2 shadow-lg">
                 <i class="fa-brands fa-whatsapp text-xl"></i>
@@ -968,167 +1042,432 @@
 
     <!-- JavaScript Application Logic -->
     <script>
-        // Set dynamic footer year & default reservation date to today
+        // Set dynamic footer year & configure reservation date picker (Min = tomorrow, Mon-Thu only)
         document.getElementById('current-year').textContent = new Date().getFullYear();
         const dateInput = document.getElementById('res-date');
-        if (dateInput) {
-            const today = new Date().toISOString().split('T')[0];
-            dateInput.value = today;
-            dateInput.min = today;
+
+        function getNextValidWeekday() {
+            const d = new Date();
+            d.setDate(d.getDate() + 1); // At least 1 day in advance
+            // Skip Friday (5), Saturday (6), Sunday (0)
+            while (d.getDay() === 0 || d.getDay() === 5 || d.getDay() === 6) {
+                d.setDate(d.getDate() + 1);
+            }
+            return d.toISOString().split('T')[0];
         }
 
-        // Afro Braai Menu Dataset (ZAR Pricing)
-        const menuData = [
-            // Braai Platters & Meats
-            {
-                id: 'platter-4',
-                category: 'platters',
-                name: 'Ultimate Shisa Nyama Platter (For 4)',
-                price: 340,
-                badge: 'Most Popular',
-                desc: 'Flame-grilled T-bone steak, beef chuck, spicy boerewors, 4 peri-peri chicken wings, creamy pap, chakalaka & 2 roosterkoek.',
-                image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'platter-2',
-                category: 'platters',
-                name: 'Willows Duo Braai Board (For 2)',
-                price: 195,
-                badge: 'Great for 2',
-                desc: 'Generous portions of beef brisket, traditional boerewors coil, quarter peri-peri chicken, pap, chakalaka & BBQ basting.',
-                image: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'tbone-steak',
-                category: 'platters',
-                name: '500g Flame-Grilled T-Bone Steak',
-                price: 165,
-                badge: 'Prime Cut',
-                desc: 'Aged Free State T-bone basted in our signature smoky Afro-herb marinade, grilled over hot coals with chips or pap.',
-                image: 'https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'wors-chuck',
-                category: 'platters',
-                name: 'Boerewors & Marinated Chuck Combo',
-                price: 120,
-                badge: 'Local Favorite',
-                desc: 'Juicy farm-style boerewors paired with tender flame-seared beef chuck, served with stiff pap and tangy chakalaka.',
-                image: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'peri-chicken',
-                category: 'platters',
-                name: 'Half Flame-Grilled Peri-Peri Chicken',
-                price: 110,
-                badge: 'Spicy / Mild',
-                desc: 'Chargrilled half chicken basted in lemon-herb or fiery peri-peri sauce, served with crispy skin-on fries or roosterkoek.',
-                image: 'https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'pork-ribs',
-                category: 'platters',
-                name: '600g Sticky Smokehouse Pork Ribs',
-                price: 185,
-                badge: 'Chef Special',
-                desc: 'Slow-cooked and finished on the open braai grid with rich smoky honey-mustard glaze and seasoned wedges.',
-                image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80'
-            },
+        function getTomorrowDateStr() {
+            const d = new Date();
+            d.setDate(d.getDate() + 1);
+            return d.toISOString().split('T')[0];
+        }
 
-            // Traditional Sides
-            {
-                id: 'pap-chakalaka',
-                category: 'sides',
-                name: 'Traditional Stiff Pap & Spicy Chakalaka',
-                price: 45,
-                badge: 'Classic',
-                desc: 'Fluffy white maize meal paired with our house-made spicy vegetable & bean chakalaka relish.',
-                image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'spinach-butternut',
-                category: 'sides',
-                name: 'Creamy Spinach & Roasted Butternut',
-                price: 55,
-                badge: 'Homestyle',
-                desc: 'Rich creamed morogo-style spinach served alongside cinnamon-kissed roasted Free State butternut.',
-                image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'roosterkoek',
-                category: 'sides',
-                name: 'Coal-Baked Braai Roosterkoek (2 pcs)',
-                price: 38,
-                badge: 'Fresh Off Coals',
-                desc: 'Traditional South African dough rolls baked slowly over warm embers, served hot with melting farm butter & cheese.',
-                image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80'
-            },
+        if (dateInput) {
+            dateInput.min = getTomorrowDateStr();
+            dateInput.value = getNextValidWeekday();
+        }
 
-            // Cocktails & Drinks
-            {
-                id: 'afro-sunset',
-                category: 'drinks',
-                name: 'Signature Afro Sunset Cocktail',
-                price: 75,
-                badge: 'House Signature',
-                desc: 'A vibrant tropical blend of Amarula, passion fruit, fresh orange, grenadine & crushed ice under the canopy lights.',
-                image: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'willows-mojito',
-                category: 'drinks',
-                name: 'Willows Berry & Mint Mojito',
-                price: 70,
-                badge: 'Refreshing',
-                desc: 'Fresh garden mint, muddled mixed berries, lime juice, white rum and sparkling soda.',
-                image: 'https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=700&q=80'
-            },
-            {
-                id: 'cider-bucket',
-                category: 'drinks',
-                name: 'Ice-Cold Local Cider / Beer Bucket (6)',
-                price: 180,
-                badge: 'Table Share',
-                desc: 'Six ice-cold South African favorites served in a chilled metal ice bucket for the table.',
-                image: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80'
-            }
+        // Complete Afro Braai Menu Dataset
+        const menuCategories = {
+            pasta: [
+                {
+                    title: 'Pasta',
+                    items: [
+                        { name: 'Chicken Alfredo', price: 140, image: 'https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=700&q=80', desc: 'Tender chicken strips, sautéed onions, and earthy mushrooms tossed with pasta in a rich, creamy cheese sauce, smooth, hearty, and comforting.' },
+                        { name: 'Cream Veggie Pasta', price: 120, image: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=700&q=80', desc: 'A vegetarian favorite. Chunky mushrooms folded into silky cream sauce, coating every strand of pasta for a simple yet indulgent bowl.' },
+                        { name: 'Saucy Meatball Pasta', price: 150, image: 'https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=80', desc: 'Juicy, fire-grilled meatballs simmered in a thick, savory tomato gravy, served over pasta for the perfect balance of smoky and saucy.' }
+                    ]
+                }
+            ],
+            flames: [
+                {
+                    title: 'Flames',
+                    items: [
+                        { name: 'Wings & Chips', price: 120, image: 'https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=700&q=80', desc: 'Smoky fire-grilled chicken wings, marinated to perfection and served with golden crispy chips.' },
+                        { name: 'Quarter Leg & Chips', price: 130, image: 'https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=700&q=80', desc: 'A juicy quarter chicken leg, slow-grilled over wood fire and served with golden crispy chips.' },
+                        { name: 'Ribs & Chips', price: 180, image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80', desc: 'Tender, fall-off-the-bone ribs basted in our signature braai sauce and served with golden crispy chips.' },
+                        { name: 'Fish, Chips & Salad', price: 160, image: 'https://images.unsplash.com/photo-1579208575657-c595a05383b7?auto=format&fit=crop&w=700&q=80', desc: 'Fish fillet grilled to perfection with a refreshing side salad and served with golden crispy chips.' }
+                    ]
+                }
+            ],
+            mains: [
+                {
+                    title: 'Mains',
+                    items: [
+                        { name: 'Pork Plate', price: 130, image: 'https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=700&q=80', desc: 'Succulent pork cuts straight off the braai. Served with a side of starch and 2 vegetable sides.' },
+                        { name: 'Lamb Plate', price: 200, image: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80', desc: 'Juicy, fire-grilled lamb infused with smoky flavor. Served with a side of starch and 2 vegetable sides.' },
+                        { name: 'Beef Plate', price: null, priceLabel: 'Price on request', image: 'https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=80', desc: 'Thick, tender beef cuts grilled over wood and flame. Served with a side of starch and 2 vegetable sides.' }
+                    ]
+                },
+                {
+                    title: 'Mixed Grills',
+                    items: [
+                        { name: 'Mixed Grill Platter for 2', price: 450, image: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80', desc: 'Juicy pork chops, tender beef chops, succulent ribs, smoky sausage, and tender chicken wings. Includes 2 portions of starch and 2 portions of vegetables.' },
+                        { name: 'Mixed Grill Platter for 4', price: 750, image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80', desc: 'Juicy pork chops, tender beef chops, succulent ribs, smoky sausage, and tender chicken wings. Includes 4 portions of starch and 5 vegetables.' }
+                    ]
+                },
+                {
+                    title: 'Sides',
+                    compact: true,
+                    items: [
+                        { name: 'Pap', price: 15 },
+                        { name: 'Samp', price: 20 },
+                        { name: 'Rice', price: 15 },
+                        { name: 'Baked Bread', price: 20 },
+                        { name: 'Chakalaka', price: 30 },
+                        { name: 'Cabbage', price: 30 },
+                        { name: 'Spinach', price: 30 },
+                        { name: 'Gravy', price: 20 }
+                    ]
+                }
+            ],
+            breakfast: [
+                {
+                    title: 'Breakfast',
+                    items: [
+                        { name: 'Muesli Bowl', price: 90, image: 'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?auto=format&fit=crop&w=700&q=80', desc: 'Crunchy muesli layered with creamy plain yogurt, a medley of fresh seasonal fruits, and a drizzle of golden honey.' },
+                        { name: 'Oats', price: 75, image: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?auto=format&fit=crop&w=700&q=80', desc: 'Warm and freshly cooked oats topped with a colorful mix of fruits for natural sweetness and energy.' },
+                        { name: 'Fruit Salad', price: 95, image: 'https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=700&q=80', desc: 'Hand-cut seasonal fruits served with a side of smooth yogurt and crunchy seeds.' },
+                        { name: 'French Toast', price: 120, image: 'https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=700&q=80', desc: 'Golden slices of French toast grilled to perfection, served with your choice of syrup or honey, fresh fruits, and a dollop of cream.' },
+                        { name: 'Afro Breakfast', price: 95, image: 'https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=700&q=80', desc: 'Two farm fresh eggs, juicy beef sausage, grilled mushrooms, pan seared tomato, and crispy toast.' },
+                        { name: 'Budget Breakfast', price: 65, image: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80', desc: 'Two eggs, one breakfast sausage, two slices of buttered toast, and a grilled tomato.' },
+                        { name: 'Protein Bowl', price: 120, image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80', desc: 'Two perfectly boiled eggs, two smoky fire-grilled meatballs, and a vibrant vegetable stir-fry.' },
+                        { name: 'South African Breakfast', price: null, priceLabel: 'Price on request', image: 'https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=700&q=80', desc: 'Creamy scrambled pap, fluffy scrambled eggs, rich tomato gravy, and juicy boerewors straight off the braai.' },
+                        { name: 'Mimosa Breakfast', price: 140, image: 'https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=700&q=80', desc: 'Two eggs, crispy bacon, mushrooms, grilled tomato, buttery croissant, cheese, fresh fruits, and a glass of bubbly mimosa.' },
+                        { name: 'Shakshuka', price: 120, image: 'https://images.unsplash.com/photo-1590412200988-a436970781fa?auto=format&fit=crop&w=700&q=80', desc: 'Two eggs gently poached in a rich tomato and pepper sauce, seasoned with warm spices, served with warm crispy ciabatta.' }
+                    ]
+                },
+                {
+                    title: 'Breakfast Toppings',
+                    compact: true,
+                    items: [
+                        { name: 'Egg (Topping)', price: 20 },
+                        { name: 'Bacon (Topping)', price: 20 },
+                        { name: 'Cheese (Topping)', price: 20 },
+                        { name: 'Sausage (Topping)', price: 30 },
+                        { name: 'Meatball (Topping)', price: 20 },
+                        { name: 'Mushrooms (Topping)', price: 20 }
+                    ]
+                }
+            ],
+            potjiekos: [
+                {
+                    title: 'Potjiekos',
+                    subtitle: 'Slow-cooked in cast iron pots over an open fire. Served with 1 portion of starch and 2 vegetable sides of your choice.',
+                    items: [
+                        { name: 'Beef Stew', price: 160, image: 'https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=700&q=80', desc: 'Tender beef chunks simmered in a flavorful, fire-kissed gravy. Served with 1 starch and 2 vegetable sides.' },
+                        { name: 'Chicken Stew', price: 140, image: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80', desc: 'Farm-style chicken pieces slow-cooked with herbs and spices. Served with 1 starch and 2 vegetable sides.' },
+                        { name: 'Mogodu', price: 120, image: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80', desc: 'Traditional tripe potjie, slow-braised until soft and tender. Served with 1 starch and 2 vegetable sides.' },
+                        { name: 'Skop', price: 170, image: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80', desc: 'Smoky sheep head potjie, cooked low and slow for bold, authentic flavor. Served with 1 starch and 2 vegetable sides.' },
+                        { name: 'Lamb Stew', price: 200, image: 'https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=700&q=80', desc: 'Succulent lamb cooked gently in its own juices with herbs and firewood smokiness. Served with 1 starch and 2 vegetable sides.' }
+                    ]
+                },
+                {
+                    title: 'Potjie Sides',
+                    compact: true,
+                    items: [
+                        { name: 'Pap (Potjie Side)', price: 15 },
+                        { name: 'Samp (Potjie Side)', price: 20 },
+                        { name: 'Rice (Potjie Side)', price: 15 },
+                        { name: 'Baked Bread (Potjie Side)', price: 20 },
+                        { name: 'Cabbage (Potjie Side)', price: 30 },
+                        { name: 'Chakalaka (Potjie Side)', price: 30 },
+                        { name: 'Spinach (Potjie Side)', price: 30 },
+                        { name: 'Gravy (Potjie Side)', price: 30 }
+                    ]
+                }
+            ],
+            drinks: [
+                {
+                    title: 'Soft Drinks',
+                    compact: true,
+                    items: [
+                        { name: 'Still water', price: 28 },
+                        { name: 'Sparkling water', price: 28 },
+                        { name: 'Coke', price: 25 },
+                        { name: 'Fanta Orange', price: 25 },
+                        { name: 'Cream soda', price: 25 },
+                        { name: 'Sprite', price: 25 },
+                        { name: 'Stoney', price: 25 },
+                        { name: 'Cappy Juices', price: 29 },
+                        { name: 'Red Bull (All Flavours)', price: 35 }
+                    ]
+                },
+                {
+                    title: 'Mixers',
+                    compact: true,
+                    items: [
+                        { name: 'Lemonade', price: 30 },
+                        { name: 'Dry Lemon', price: 30 },
+                        { name: 'Ginger Ale', price: 30 },
+                        { name: 'Tonic Water', price: 30 },
+                        { name: 'Pink Tonic', price: 30 },
+                        { name: 'Appletizer', price: 35 },
+                        { name: 'Grapetizer', price: 35 }
+                    ]
+                },
+                {
+                    title: 'Hot Beverages & Home Brews',
+                    compact: true,
+                    items: [
+                        { name: 'Coffee', price: 30 },
+                        { name: 'Tea', price: 28 },
+                        { name: 'Ginger Beer', price: 40 },
+                        { name: 'Mqombothi', price: 50 }
+                    ]
+                }
+            ],
+            cocktails: [
+                {
+                    title: 'Cocktails',
+                    items: [
+                        { name: 'Mojito', price: 100, desc: 'White rum with fresh lime and mint, lightly sweetened with sugar syrup and topped with soda water.' },
+                        { name: 'Margarita', price: 95, desc: 'A bright, tart blend of tequila, triple sec and freshly squeezed lime juice.' },
+                        { name: 'Strawberry Daiquiri', price: 100, desc: 'White rum and strawberry purée with a tangy lift of lime juice and a touch of sugar syrup.' },
+                        { name: 'Long Island Iced Tea', price: 110, desc: 'Vodka, gin, white rum, tequila and triple sec, balanced with lemon juice and sugar syrup, finished with a splash of cola.' },
+                        { name: 'Cosmopolitan', price: 90, desc: 'Vodka and triple sec with the crisp tang of cranberry and lime juice.' },
+                        { name: 'Whiskey Sour', price: 90, desc: 'Whiskey softened with a touch of sugar syrup and brightened with fresh lemon juice.' },
+                        { name: 'Bob Marley', price: 95, desc: 'A colourful mix of vodka, orange juice and grenadine with a cool peppermint liqueur finish.' },
+                        { name: 'Piña Colada', price: 100, desc: 'Tequila and white rum with zesty lime cordial and sweet piña colada syrup.' },
+                        { name: 'Purple Haze', price: 130, desc: 'Tequila, gin, vodka and triple sec with grenadine and blue curaçao, topped with lemonade.' }
+                    ]
+                },
+                {
+                    title: 'Mocktails',
+                    items: [
+                        { name: 'Mojito (Mocktail)', price: 70, desc: 'Fresh lime and mint, lightly sweetened with sugar syrup and topped with sparkling soda water.' },
+                        { name: 'Strawberry Daiquiri (Mocktail)', price: 75, desc: 'Smooth strawberry purée with a tangy splash of lime juice and a touch of sugar syrup.' },
+                        { name: 'Piña Colada (Mocktail)', price: 70, desc: 'A tropical blend with zesty lime cordial and sweet piña colada syrup.' },
+                        { name: 'Long Island Iced Tea (Mocktail)', price: 75, desc: 'A refreshing blend of lemon and cola with a touch of sweetness.' },
+                        { name: 'Bikini Martini (Mocktail)', price: 65, desc: 'A bright, alcohol-free take on the tropical martini.' }
+                    ]
+                },
+                {
+                    title: 'Shooters',
+                    compact: true,
+                    items: [
+                        { name: 'Blow Job (Shooter)', price: 50 },
+                        { name: 'Oyster (Shooter)', price: 40 },
+                        { name: 'Jägerbomb (Shooter)', price: 50 },
+                        { name: 'Springbok (Shooter)', price: 45 }
+                    ]
+                }
+            ],
+            ciders: [
+                {
+                    title: 'Ciders',
+                    compact: true,
+                    items: [
+                        { name: 'Bernini Classic', price: 33 },
+                        { name: 'Bernini Blush', price: 33 },
+                        { name: 'Bernini Mimosa', price: 33 },
+                        { name: 'Bernini Amber', price: 30 },
+                        { name: 'Ice Tropez', price: 120 },
+                        { name: 'Brutal Fruit Strawberry', price: 30 },
+                        { name: 'Brutal Fruit Ruby Apple', price: 30 },
+                        { name: "Hunter's Gold", price: 30 },
+                        { name: "Hunter's Dry", price: 30 },
+                        { name: 'Savanna Dry', price: 35 },
+                        { name: 'Savanna Angry Lemon', price: 30 },
+                        { name: 'J.C Le Roux La Fleurette', price: 33 },
+                        { name: 'J.C Le Roux La Domaine', price: 33 }
+                    ]
+                },
+                {
+                    title: 'Beers',
+                    compact: true,
+                    items: [
+                        { name: 'Corona', price: 35 },
+                        { name: 'Flying Fish', price: 33 },
+                        { name: 'Black Label', price: 30 },
+                        { name: 'Windhoek Draught', price: 30 },
+                        { name: 'Windhoek Lager', price: 30 },
+                        { name: 'Castle Lager', price: 30 },
+                        { name: 'Castle Lite', price: 30 },
+                        { name: 'Castle Milk Stout', price: 30 },
+                        { name: 'Amstel Lager', price: 30 },
+                        { name: 'Heineken Lager', price: 30 },
+                        { name: 'Heineken Silver', price: 30 },
+                        { name: 'Sol', price: 30 },
+                        { name: 'Stella Artois', price: 35 },
+                        { name: 'Devils Peak', price: 30 }
+                    ]
+                },
+                {
+                    title: 'Wines by the Glass',
+                    compact: true,
+                    items: [
+                        { name: 'Dry Red (Glass)', price: 35 },
+                        { name: 'Sweet Red (Glass)', price: 35 },
+                        { name: 'Rosé (Glass)', price: 35 },
+                        { name: 'Dry White (Glass)', price: 35 },
+                        { name: 'Sweet White (Glass)', price: 35 }
+                    ]
+                },
+                {
+                    title: 'Champagne',
+                    compact: true,
+                    items: [
+                        { name: 'Moët & Chandon Brut Impérial', price: 1600 },
+                        { name: 'Moët & Chandon Nectar Impérial', price: 1800 },
+                        { name: 'Veuve Clicquot Brut', price: 1800 },
+                        { name: 'Veuve Clicquot Rich', price: 2100 }
+                    ]
+                }
+            ],
+            spirits: [
+                {
+                    title: 'Bottled Spirits & Liqueurs',
+                    compact: true,
+                    items: [
+                        { name: 'Jameson (Bottle)', price: 1200 },
+                        { name: 'Jameson Select (Bottle)', price: 1350 },
+                        { name: "The Glenlivet Founder's Reserve (Bottle)", price: 1300 },
+                        { name: 'The Glenlivet 12 Years (Bottle)', price: 1500 },
+                        { name: 'The Glenlivet 15 Years (Bottle)', price: 2600 },
+                        { name: 'Glenfiddich 12 Years (Bottle)', price: 1800 },
+                        { name: 'Glenfiddich 15 Years (Bottle)', price: 2900 },
+                        { name: 'Johnnie Walker Black Label (Bottle)', price: 1600 },
+                        { name: 'Johnnie Walker Gold Label Reserve (Bottle)', price: 1700 },
+                        { name: 'Monkey Shoulder (Bottle)', price: 1300 },
+                        { name: 'Hennessy V.S (Bottle)', price: 1400 },
+                        { name: 'Hennessy V.S.O.P (Bottle)', price: 2000 },
+                        { name: 'Rémy Martin V.S (Bottle)', price: 1500 },
+                        { name: 'Rémy Martin V.S.O.P (Bottle)', price: 2000 },
+                        { name: 'Don Julio Blanco (Bottle)', price: 1600 },
+                        { name: 'Don Julio Reposado (Bottle)', price: 2000 },
+                        { name: 'Cîroc Vodka (Bottle)', price: 1100 },
+                        { name: 'SKYY Vodka (Bottle)', price: 900 },
+                        { name: 'Malfy Gin (Bottle)', price: 1000 },
+                        { name: 'Inverroche Gin (Bottle)', price: 1100 },
+                        { name: 'Jägermeister (Bottle)', price: 900 }
+                    ]
+                },
+                {
+                    title: 'Shots',
+                    compact: true,
+                    items: [
+                        { name: 'Inverroche Gin (Shot)', price: 55 },
+                        { name: 'Jameson (Shot)', price: 50 },
+                        { name: 'Jameson Select (Shot)', price: 60 },
+                        { name: 'Johnnie Walker Black Label (Shot)', price: 55 },
+                        { name: 'Glenfiddich 12 Years (Shot)', price: 65 },
+                        { name: 'Monkey Shoulder (Shot)', price: 60 },
+                        { name: 'Hennessy V.S (Shot)', price: 65 },
+                        { name: 'Hennessy V.S.O.P (Shot)', price: 80 },
+                        { name: 'Rémy Martin V.S (Shot)', price: 65 },
+                        { name: 'Rémy Martin V.S.O.P (Shot)', price: 80 },
+                        { name: 'SKYY Vodka (Shot)', price: 40 },
+                        { name: 'Cîroc Vodka (Shot)', price: 50 },
+                        { name: 'Klipdrift (Shot)', price: 35 },
+                        { name: 'Richelieu (Shot)', price: 35 },
+                        { name: 'Amarula (Shot)', price: 35 },
+                        { name: 'Jägermeister (Shot)', price: 40 },
+                        { name: 'Malfy Gin (Shot)', price: 40 },
+                        { name: 'Olmeca Reposado (Shot)', price: 40 },
+                        { name: 'Olmeca Blanco (Shot)', price: 40 },
+                        { name: 'Casamigos Reposado (Shot)', price: 65 },
+                        { name: 'Casamigos Blanco (Shot)', price: 65 }
+                    ]
+                }
+            ]
+        };
+
+        // Recommended Add-Ons inside Cart Drawer
+        const recommendedAddOns = [
+            { name: 'Pap', price: 15, tag: 'Side' },
+            { name: 'Chakalaka', price: 30, tag: 'Side' },
+            { name: 'Gravy', price: 20, tag: 'Side' },
+            { name: 'Coke', price: 25, tag: 'Drink' },
+            { name: 'Stoney', price: 25, tag: 'Drink' },
+            { name: 'Savanna Dry', price: 35, tag: 'Cider' },
+            { name: 'Mojito (Mocktail)', price: 70, tag: 'Mocktail' }
         ];
 
         // State Management
-        let currentCategory = 'platters';
+        let currentCategory = 'pasta';
         let cart = [];
         let orderType = '';
 
-        // Render Menu Items based on selected tab
+        // Render Menu Sections
         function renderMenu(category) {
-            const grid = document.getElementById('menu-grid');
-            const filtered = menuData.filter(item => item.category === category);
+            const container = document.getElementById('menu-grid');
+            const sections = menuCategories[category] || [];
 
-            grid.innerHTML = filtered.map(item => `
-                <div class="fade-in bg-charcoal border border-white/10 hover:border-gold/40 rounded-3xl overflow-hidden flex flex-col justify-between transition duration-300 group shadow-lg">
-                    <div>
-                        <div class="relative h-48 overflow-hidden">
-                            <img src="${item.image}" alt="${item.name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                            <span class="absolute top-3 left-3 bg-charcoal/85 backdrop-blur-sm text-gold text-[11px] font-bold px-3 py-1 rounded-full border border-gold/25">
-                                ${item.badge}
-                            </span>
-                        </div>
-                        <div class="p-6 pb-4">
-                            <div class="flex justify-between items-start gap-3">
-                                <h3 class="font-display text-xl font-bold text-cream leading-snug">${item.name}</h3>
-                                <span class="text-gold font-extrabold text-lg shrink-0">R${item.price}</span>
+            container.innerHTML = sections.map(section => {
+                const headerHtml = `
+                    <div class="mb-5">
+                        <h3 class="font-display text-2xl sm:text-3xl font-bold text-gold">${section.title}</h3>
+                        ${section.subtitle ? `<p class="text-sm text-cream/70 mt-1">${section.subtitle}</p>` : ''}
+                    </div>
+                `;
+
+                if (section.compact) {
+                    return `
+                        <div class="fade-in">
+                            ${headerHtml}
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                                ${section.items.map(item => `
+                                    <div class="bg-charcoal border border-white/10 hover:border-gold/35 rounded-2xl p-4 flex items-center justify-between gap-3 transition">
+                                        <div>
+                                            <h4 class="font-bold text-sm text-cream">${item.name}</h4>
+                                            <span class="text-gold font-bold text-sm">R${item.price}</span>
+                                        </div>
+                                        <button onclick="addToCart('${item.name.replace(/'/g, "\\'")}', ${item.price})" class="shrink-0 py-2 px-3.5 rounded-xl bg-surface-light hover:bg-ember text-cream font-bold text-xs border border-white/10 hover:border-ember transition flex items-center gap-1.5">
+                                            <i class="fa-solid fa-plus text-[10px]"></i> Add
+                                        </button>
+                                    </div>
+                                `).join('')}
                             </div>
-                            <p class="text-sm text-cream/70 mt-2 leading-relaxed">${item.desc}</p>
+                        </div>
+                    `;
+                }
+
+                return `
+                    <div class="fade-in">
+                        ${headerHtml}
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+                            ${section.items.map(item => {
+                                const hasPrice = item.price !== null && item.price !== undefined;
+                                const priceDisplay = hasPrice ? `R${item.price}` : (item.priceLabel || 'Price on request');
+                                const fallbackImg = `https://placehold.co/700x400/1E1916/E5A93C?text=${encodeURIComponent(item.name)}`;
+                                const imageHtml = item.image ? `
+                                    <div class="relative h-44 w-full overflow-hidden bg-surface-light">
+                                        <img src="${item.image}" alt="${item.name}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackImg}';" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    </div>
+                                ` : '';
+                                return `
+                                    <div class="group bg-charcoal border border-white/10 hover:border-gold/40 rounded-3xl overflow-hidden flex flex-col justify-between transition duration-300 shadow-lg">
+                                        <div>
+                                            ${imageHtml}
+                                            <div class="p-6 pb-0">
+                                                <div class="flex justify-between items-start gap-3">
+                                                    <h4 class="font-display text-xl font-bold text-cream leading-snug">${item.name}</h4>
+                                                    <span class="text-gold font-extrabold ${hasPrice ? 'text-lg' : 'text-xs bg-gold/15 px-2.5 py-1 rounded-full'} shrink-0">${priceDisplay}</span>
+                                                </div>
+                                                ${item.desc ? `<p class="text-sm text-cream/70 mt-2.5 leading-relaxed">${item.desc}</p>` : ''}
+                                            </div>
+                                        </div>
+                                        <div class="p-6 pt-5">
+                                            ${hasPrice ? `
+                                                <button onclick="addToCart('${item.name.replace(/'/g, "\\'")}', ${item.price})" class="w-full py-3 px-4 rounded-xl bg-surface-light hover:bg-ember text-cream font-bold text-sm border border-white/10 hover:border-ember transition flex items-center justify-center gap-2">
+                                                    <i class="fa-solid fa-plus text-xs"></i>
+                                                    <span>Add to Order</span>
+                                                </button>
+                                            ` : `
+                                                <a href="https://wa.me/27817454838?text=${encodeURIComponent(`Dumela Afro Braai! Please confirm the price for ${item.name}.`)}" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-whatsapp/15 hover:bg-whatsapp text-whatsapp hover:text-charcoal font-bold text-sm border border-whatsapp/30 transition flex items-center justify-center gap-2">
+                                                    <i class="fa-brands fa-whatsapp"></i>
+                                                    <span>Ask Price on WhatsApp</span>
+                                                </a>
+                                            `}
+                                        </div>
+                                    </div>
+                                `;
+                            }).join('')}
                         </div>
                     </div>
-                    <div class="px-6 pb-6 pt-2">
-                        <button onclick="addToCart('${item.name.replace(/'/g, "\\'")}', ${item.price})" class="w-full py-3 px-4 rounded-xl bg-surface-light hover:bg-ember text-cream font-bold text-sm border border-white/10 hover:border-ember transition flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-plus text-xs"></i>
-                            <span>Add to Order</span>
-                        </button>
-                    </div>
-                </div>
-            `).join('');
+                `;
+            }).join('');
         }
 
         // Switch Menu Category Tabs
@@ -1170,8 +1509,9 @@
 
         function setOrderType(type) {
             orderType = type;
-            const sitBtn = document.getElementById('type-sitin');
             const colBtn = document.getElementById('type-collection');
+            const delBtn = document.getElementById('type-delivery');
+            const delBox = document.getElementById('delivery-details-box');
             const statusEl = document.getElementById('order-type-status');
             const warningEl = document.getElementById('order-type-warning');
             const boxEl = document.getElementById('order-type-box');
@@ -1181,24 +1521,45 @@
             statusEl.textContent = 'Selected ✓';
             statusEl.className = 'text-[11px] font-bold text-whatsapp';
 
-            if (type === 'Sit In (Dine-In)') {
-                sitBtn.className = 'py-2.5 px-3 rounded-xl bg-ember text-white border border-ember font-bold text-xs transition flex items-center justify-center gap-2 shadow';
-                colBtn.className = 'py-2.5 px-3 rounded-xl bg-surface-light hover:bg-white/10 text-cream/80 border border-white/15 font-bold text-xs transition flex items-center justify-center gap-2';
-            } else {
+            if (type === 'Collection') {
                 colBtn.className = 'py-2.5 px-3 rounded-xl bg-ember text-white border border-ember font-bold text-xs transition flex items-center justify-center gap-2 shadow';
-                sitBtn.className = 'py-2.5 px-3 rounded-xl bg-surface-light hover:bg-white/10 text-cream/80 border border-white/15 font-bold text-xs transition flex items-center justify-center gap-2';
+                delBtn.className = 'py-2.5 px-3 rounded-xl bg-surface-light hover:bg-white/10 text-cream/80 border border-white/15 font-bold text-xs transition flex items-center justify-center gap-2';
+                delBox.classList.add('hidden');
+            } else {
+                delBtn.className = 'py-2.5 px-3 rounded-xl bg-ember text-white border border-ember font-bold text-xs transition flex items-center justify-center gap-2 shadow';
+                colBtn.className = 'py-2.5 px-3 rounded-xl bg-surface-light hover:bg-white/10 text-cream/80 border border-white/15 font-bold text-xs transition flex items-center justify-center gap-2';
+                delBox.classList.remove('hidden');
             }
+            updateCartUI();
         }
 
         function updateCartUI() {
             const badge = document.getElementById('cart-badge');
             const bannerCount = document.getElementById('banner-cart-count');
             const container = document.getElementById('cart-items-container');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const feeRow = document.getElementById('delivery-fee-row');
+            const feeEl = document.getElementById('cart-delivery-fee');
             const totalEl = document.getElementById('cart-total');
             const checkoutBtn = document.getElementById('whatsapp-checkout-btn');
+            const recSection = document.getElementById('cart-recommendations');
+            const recList = document.getElementById('recommendations-list');
 
             const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
-            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            // Delivery Fee Logic: R50 for orders <= R500, FREE for orders > R500
+            let deliveryFee = 0;
+            if (orderType === 'Delivery' && subtotal > 0) {
+                deliveryFee = subtotal > 500 ? 0 : 50;
+                feeRow.classList.remove('hidden');
+                feeEl.textContent = deliveryFee === 0 ? 'FREE' : `R${deliveryFee}`;
+                feeEl.className = deliveryFee === 0 ? 'font-bold text-whatsapp' : 'font-semibold text-gold';
+            } else {
+                feeRow.classList.add('hidden');
+            }
+
+            const grandTotal = subtotal + deliveryFee;
 
             if (totalQty > 0) {
                 badge.textContent = totalQty;
@@ -1207,17 +1568,19 @@
                 badge.classList.add('hidden');
             }
             bannerCount.textContent = totalQty;
-            totalEl.textContent = `R${totalPrice}`;
+            subtotalEl.textContent = `R${subtotal}`;
+            totalEl.textContent = `R${grandTotal}`;
 
             if (cart.length === 0) {
                 checkoutBtn.disabled = true;
+                recSection.classList.add('hidden');
                 container.innerHTML = `
-                    <div class="text-center py-12 space-y-3">
+                    <div class="text-center py-10 space-y-3">
                         <div class="w-16 h-16 rounded-full bg-white/5 text-cream/40 flex items-center justify-center mx-auto text-2xl">
                             <i class="fa-solid fa-fire-burner"></i>
                         </div>
-                        <p class="font-display text-lg font-bold text-cream/80">Your braai order is empty</p>
-                        <p class="text-xs text-cream/55 max-w-xs mx-auto">Add platters, steaks, traditional sides or cocktails from the menu to send your order directly via WhatsApp.</p>
+                        <p class="font-display text-lg font-bold text-cream/80">Your order is empty</p>
+                        <p class="text-xs text-cream/55 max-w-xs mx-auto">Add meals, platters, sides, or drinks from the menu to send your order directly via WhatsApp.</p>
                     </div>
                 `;
                 return;
@@ -1241,64 +1604,112 @@
                     </div>
                 </div>
             `).join('');
+
+            // Render smart recommendations (exclude items already in cart)
+            const suggestions = recommendedAddOns.filter(rec => !cart.some(c => c.name === rec.name)).slice(0, 4);
+            if (suggestions.length > 0) {
+                recSection.classList.remove('hidden');
+                recList.innerHTML = suggestions.map(rec => `
+                    <div class="flex items-center justify-between gap-2 bg-charcoal/80 border border-white/10 rounded-xl px-3.5 py-2.5">
+                        <div class="flex items-center gap-2">
+                            <span class="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-gold/15 text-gold">${rec.tag}</span>
+                            <span class="text-xs font-semibold text-cream">${rec.name}</span>
+                            <span class="text-xs text-gold font-bold">R${rec.price}</span>
+                        </div>
+                        <button onclick="addToCart('${rec.name.replace(/'/g, "\\'")}', ${rec.price})" class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-ember hover:bg-ember-dark text-white transition">
+                            + Add
+                        </button>
+                    </div>
+                `).join('');
+            } else {
+                recSection.classList.add('hidden');
+            }
         }
 
         function checkoutViaWhatsApp() {
             if (cart.length === 0) return;
 
+            const warningEl = document.getElementById('order-type-warning');
+            const boxEl = document.getElementById('order-type-box');
+
             if (!orderType) {
-                const warningEl = document.getElementById('order-type-warning');
-                const boxEl = document.getElementById('order-type-box');
+                warningEl.querySelector('span').textContent = 'Please select Collection or Delivery before sending your WhatsApp order!';
                 warningEl.classList.remove('hidden');
                 boxEl.classList.add('ring-2', 'ring-ember', 'bg-ember/10');
-                showToast('Please select Sit In or Collection first!');
+                showToast('Please select Collection or Delivery first!');
                 return;
             }
 
-            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            let deliveryDetailsText = '';
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            let deliveryFee = 0;
+
+            if (orderType === 'Delivery') {
+                const phone = document.getElementById('delivery-phone').value.trim();
+                const address = document.getElementById('delivery-address').value.trim();
+
+                if (!phone || !address) {
+                    warningEl.querySelector('span').textContent = 'Please enter both your phone number and Bloemfontein delivery address.';
+                    warningEl.classList.remove('hidden');
+                    boxEl.classList.add('ring-2', 'ring-ember', 'bg-ember/10');
+                    showToast('Phone number & delivery address required!');
+                    return;
+                }
+
+                deliveryFee = subtotal > 500 ? 0 : 50;
+                const feeLabel = deliveryFee === 0 ? 'FREE (Order over R500)' : `R${deliveryFee}`;
+                deliveryDetailsText = `\n*Customer Phone:* ${phone}\n*Delivery Address:* ${address}\n*Delivery Fee:* ${feeLabel}`;
+            }
+
+            warningEl.classList.add('hidden');
+            boxEl.classList.remove('ring-2', 'ring-ember', 'bg-ember/10');
+
+            const grandTotal = subtotal + deliveryFee;
             const itemLines = cart.map(item => `• ${item.qty}x ${item.name} (R${item.price * item.qty})`).join('\n');
 
-            const message = `Dumela Afro Braai Willows! 🔥\nI would like to place an order:\n\n*Order Type:* ${orderType}\n\n*Items:*\n${itemLines}\n\n*Estimated Total:* R${totalPrice}\n\nPlease confirm prep time. Thank you!`;
+            const message = `Dumela Afro Braai Bloemfontein! 🔥\nI would like to place an order:\n\n*Fulfillment:* ${orderType}${deliveryDetailsText}\n\n*Items:*\n${itemLines}\n\n*Subtotal:* R${subtotal}\n*Grand Total:* R${grandTotal}\n\nPlease confirm prep time. Thank you!`;
 
             const whatsappUrl = `https://wa.me/27817454838?text=${encodeURIComponent(message)}`;
             window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
         }
 
-        // Drawer & Mobile Menu Toggles
-        function toggleCartDrawer() {
-            const drawer = document.getElementById('cart-drawer');
-            const backdrop = document.getElementById('cart-drawer-backdrop');
-            const isClosed = drawer.classList.contains('translate-x-full');
+        // Reservation Date Validation (1 day advance + Mon-Thu only)
+        function validateReservationDate() {
+            const dateVal = document.getElementById('res-date').value;
+            const errorEl = document.getElementById('res-date-error');
+            if (!dateVal) return false;
 
-            if (isClosed) {
-                drawer.classList.remove('translate-x-full');
-                backdrop.classList.remove('hidden');
-            } else {
-                drawer.classList.add('translate-x-full');
-                backdrop.classList.add('hidden');
+            const selected = new Date(`${dateVal}T12:00:00`);
+            const tomorrow = new Date();
+            tomorrow.setHours(0, 0, 0, 0);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+
+            const dayOfWeek = selected.getDay(); // 0=Sun, 5=Fri, 6=Sat
+
+            if (selected < tomorrow) {
+                errorEl.querySelector('span').textContent = 'Reservations must be made at least 1 day in advance (no same-day or past bookings).';
+                errorEl.classList.remove('hidden');
+                return false;
             }
-        }
 
-        function toggleMobileMenu() {
-            const menu = document.getElementById('mobile-menu');
-            menu.classList.toggle('hidden');
-        }
+            if (dayOfWeek === 0 || dayOfWeek === 5 || dayOfWeek === 6) {
+                errorEl.querySelector('span').textContent = 'Reservations are only available Monday – Thursday (no Friday or weekend reservations).';
+                errorEl.classList.remove('hidden');
+                return false;
+            }
 
-        // Toast Feedback
-        let toastTimeout;
-        function showToast(msg) {
-            const toast = document.getElementById('toast');
-            document.getElementById('toast-message').textContent = msg;
-            toast.classList.remove('translate-y-10', 'opacity-0');
-            clearTimeout(toastTimeout);
-            toastTimeout = setTimeout(() => {
-                toast.classList.add('translate-y-10', 'opacity-0');
-            }, 3000);
+            errorEl.classList.add('hidden');
+            return true;
         }
 
         // Table Reservation Handler
         function handleReservationSubmit(event) {
             event.preventDefault();
+
+            if (!validateReservationDate()) {
+                showToast('Please choose a valid Mon–Thu date at least 1 day ahead.');
+                return;
+            }
 
             const name = document.getElementById('res-name').value.trim();
             const phone = document.getElementById('res-phone').value.trim();
@@ -1321,7 +1732,7 @@
             document.getElementById('conf-notes').textContent = notes;
 
             // Build Direct WhatsApp Booking Confirmation Message
-            const waText = `Dumela Afro Braai Willows! 🔥\nI'd like to confirm my table reservation:\n\n*Ref:* ${refCode}\n*Name:* ${name}\n*Phone:* ${phone}\n*Party Size:* ${guests}\n*Date:* ${date}\n*Time:* ${time}\n*Seating:* ${seating}\n*Notes:* ${notes}\n\nSee you at 73 Park Road!`;
+            const waText = `Dumela Afro Braai Bloemfontein! 🔥\nI'd like to confirm my table reservation:\n\n*Ref:* ${refCode}\n*Name:* ${name}\n*Phone:* ${phone}\n*Party Size:* ${guests}\n*Date:* ${date}\n*Time:* ${time}\n*Seating:* ${seating}\n*Notes:* ${notes}\n\nSee you at 80A Kellner Street!`;
             document.getElementById('conf-whatsapp-link').href = `https://wa.me/27817454838?text=${encodeURIComponent(waText)}`;
 
             // Swap Form for Confirmation Pass
@@ -1335,8 +1746,42 @@
             document.getElementById('reservation-form').classList.remove('hidden');
         }
 
+        // UI Helpers: Cart Drawer, Mobile Menu & Toast Notification
+        function toggleCartDrawer() {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-drawer-backdrop');
+            if (!drawer || !backdrop) return;
+            const isOpen = !drawer.classList.contains('translate-x-full');
+            if (isOpen) {
+                drawer.classList.add('translate-x-full');
+                backdrop.classList.add('hidden');
+            } else {
+                drawer.classList.remove('translate-x-full');
+                backdrop.classList.remove('hidden');
+            }
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (!menu) return;
+            menu.classList.toggle('hidden');
+        }
+
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            if (!toast || !toastMessage) return;
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-y-10', 'opacity-0', 'pointer-events-none');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-10', 'opacity-0', 'pointer-events-none');
+            }, 3000);
+        }
+
         // Initialize Default View
-        renderMenu('platters');
+        renderMenu('pasta');
         updateCartUI();
     </script>
 </body>
