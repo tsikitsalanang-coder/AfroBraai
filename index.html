@@ -19,37 +19,57 @@
     <script>
         tailwind.config = {
             theme: {
-                extend: {
-                    colors: {
-                        charcoal: '#14110F',
-                        ember: '#D95D39',
-                        'ember-dark': '#B84725',
-                        gold: '#E5A93C',
-                        sand: '#C29B6B',
-                        'sand-dark': '#A67F50',
-                        cream: '#F7F3EE',
-                        surface: '#1E1916',
-                        'surface-light': '#29221E',
-                        whatsapp: '#25D366',
-                        'whatsapp-dark': '#1EBE5D'
-                    },
-                    fontFamily: {
-                        display: ['"Playfair Display"', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        bauhaus: ['"Bauhaus 93"', '"Trebuchet MS"', 'sans-serif']
-                    }
-                }
-            }
-        }
+            extend: {
+                colors: {
+                kraft: '#A8895E',
+                'kraft-dark': '#8F7149',
+                oat: '#BFA37B',
+                cream: '#E2D3BC',
+                espresso: '#1F1611',
+                walnut: '#4D3B2D',
+                charcoal: '#19130F',
+                ember: '#B8431F',
+                'ember-dark': '#933316',
+                gold: '#8C5812',
+                'gold-bright': '#D49A35',
+                whatsapp: '#25D366',
+                'whatsapp-dark': '#1EBE5D',
+                },
+                fontFamily: {
+                display: ['"Playfair Display"', 'serif'],
+                sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                bauhaus: ['"Bauhaus 93"', '"Trebuchet MS"', 'sans-serif'],
+                },
+            },
+            },
+        };
     </script>
 
     <style>
-        /* Custom Afro-Chic Styling & Animations */
         :root {
-            --charcoal: #14110F;
-            --ember: #D95D39;
-            --gold: #E5A93C;
-            --cream: #F7F3EE;
+            --kraft: #A8895E;
+            --kraft-dark: #8F7149;
+            --oat: #BFA37B;
+            --cream: #E2D3BC;
+            --espresso: #1F1611;
+            --walnut: #4D3B2D;
+            --charcoal: #19130F;
+            --ember: #B8431F;
+            --ember-dark: #933316;
+            --gold: #8C5812;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--kraft);
+            background-image: radial-gradient(rgba(25, 19, 15, 0.06) 1px, transparent 0);
+            background-size: 16px 16px;
+            color: var(--espresso);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
         }
 
         .font-bauhaus-afro {
@@ -57,60 +77,54 @@
             letter-spacing: 0.03em;
         }
 
-        body {
-            background-color: var(--charcoal);
-            color: var(--cream);
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            overflow-x: hidden;
-        }
-
-        /* Subtle African geometric border pattern */
         .afro-pattern-border {
             background-image: repeating-linear-gradient(
-                45deg,
-                rgba(229, 169, 60, 0.15) 0px,
-                rgba(229, 169, 60, 0.15) 10px,
-                rgba(217, 93, 57, 0.15) 10px,
-                rgba(217, 93, 57, 0.15) 20px
+            45deg,
+            rgba(184, 67, 31, 0.14) 0px,
+            rgba(184, 67, 31, 0.14) 10px,
+            rgba(25, 19, 15, 0.1) 10px,
+            rgba(25, 19, 15, 0.1) 20px
             );
         }
 
-        /* Warm Ember Glow */
         .ember-glow {
-            box-shadow: 0 10px 35px -10px rgba(217, 93, 57, 0.45);
+            box-shadow: 0 10px 26px -10px rgba(147, 51, 22, 0.45);
         }
 
         .gold-glow {
-            box-shadow: 0 8px 30px -8px rgba(229, 169, 60, 0.35);
+            box-shadow: 0 8px 22px -10px rgba(140, 88, 18, 0.35);
         }
 
-        /* Hero Parallax & Gradient Overlay */
         .hero-bg {
-            background-image: linear-gradient(
+            background-image:
+            linear-gradient(
                 to bottom,
-                rgba(20, 17, 15, 0.72) 0%,
-                rgba(20, 17, 15, 0.65) 50%,
-                rgba(20, 17, 15, 0.98) 100%
+                rgba(25, 19, 15, 0.78) 0%,
+                rgba(25, 19, 15, 0.62) 55%,
+                rgba(168, 137, 94, 0.98) 100%
             ),
             url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1920&q=80');
             background-size: cover;
             background-position: center;
         }
 
-        /* Floating WhatsApp Pulse Animation */
+        .afro-card {
+            background-color: var(--cream);
+            color: var(--espresso);
+            border: 1px solid rgba(77, 59, 45, 0.28);
+            box-shadow: 0 6px 20px -10px rgba(25, 19, 15, 0.28);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .afro-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 26px -12px rgba(25, 19, 15, 0.38);
+        }
+
         @keyframes pulse-ring {
-            0% {
-                transform: scale(0.95);
-                opacity: 0.75;
-            }
-            70% {
-                transform: scale(1.25);
-                opacity: 0;
-            }
-            100% {
-                transform: scale(1.25);
-                opacity: 0;
-            }
+            0% { transform: scale(0.95); opacity: 0.75; }
+            70% { transform: scale(1.25); opacity: 0; }
+            100% { transform: scale(1.25); opacity: 0; }
         }
 
         .whatsapp-pulse::before {
@@ -123,22 +137,20 @@
             animation: pulse-ring 2.2s infinite;
         }
 
-        /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #14110F;
+            background: var(--oat);
         }
         ::-webkit-scrollbar-thumb {
-            background: #3A302B;
+            background: var(--walnut);
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #D95D39;
+            background: var(--ember);
         }
 
-        /* Smooth Fade In */
         .fade-in {
             animation: fadeIn 0.4s ease-out forwards;
         }
@@ -385,6 +397,374 @@
         </div>
     </section>
 
+    <!-- OUR CULTURE SECTION -->
+    <section id="culture"
+        class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-surface/60 border-y border-white/10">
+
+        <div class="max-w-7xl mx-auto">
+
+            <!-- SECTION HEADING -->
+            <div class="text-center max-w-3xl mx-auto mb-14 space-y-5">
+
+                <span class="text-ember font-bold tracking-widest uppercase text-sm">
+                    Our Heritage • Our Identity • Our People
+                </span>
+
+                <h2 class="font-display text-4xl sm:text-5xl font-bold text-cream">
+                    Our <span class="text-gold">Culture</span>
+                </h2>
+
+                <p class="text-cream/80 text-lg leading-relaxed">
+                    At Afro Braai, culture is more than tradition.
+                    It is the food we share, the music that brings us together,
+                    and the memories we create around the fire.
+                </p>
+
+            </div>
+
+            <!-- MAIN CULTURE STORY -->
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+
+                <!-- MAIN CULTURE IMAGE -->
+                <!-- MAIN CULTURE IMAGE: THREE PHOTO SLIDESHOW -->
+                <div class="relative">
+
+                    <div id="culture-slideshow"
+                        class="relative w-full h-[420px] rounded-3xl overflow-hidden shadow-2xl border border-white/10">
+
+                        <!-- IMAGE 1 -->
+                        <img
+                            src="images/front.jpeg"
+                            alt="Afro Braai culture photograph 1"
+                            class="culture-slide absolute inset-0 w-full h-full object-cover opacity-100 transition-opacity duration-700"
+                        >
+
+                        <!-- IMAGE 2 -->
+                        <img
+                            src="images/mqombothi 1.jpeg"
+                            alt="Afro Braai culture photograph 2"
+                            class="culture-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700"
+                        >
+
+                        <!-- IMAGE 3 -->
+                        <img
+                            src="images/mqombothi 2.jpeg"
+                            alt="Afro Braai culture photograph 3"
+                            class="culture-slide absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700"
+                        >
+
+                        <!-- CULTURE BADGE -->
+                        <div class="absolute bottom-5 left-5 bg-charcoal/90 backdrop-blur-md px-5 py-3 rounded-xl border border-gold/30 z-10">
+
+                            <span class="text-gold font-bold text-sm">
+                                Proudly African 🇿🇦
+                            </span>
+
+                        </div>
+
+                        <!-- SLIDESHOW DOTS -->
+                        <div class="absolute bottom-5 right-5 flex gap-2 z-10">
+
+                            <button type="button" onclick="showCultureSlide(0)"
+                                class="culture-dot w-3 h-3 rounded-full bg-gold"
+                                aria-label="Show culture photograph 1"></button>
+
+                            <button type="button" onclick="showCultureSlide(1)"
+                                class="culture-dot w-3 h-3 rounded-full bg-white/50"
+                                aria-label="Show culture photograph 2"></button>
+
+                            <button type="button" onclick="showCultureSlide(2)"
+                                class="culture-dot w-3 h-3 rounded-full bg-white/50"
+                                aria-label="Show culture photograph 3"></button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CULTURE DESCRIPTION -->
+                <div class="space-y-6">
+
+                    <span class="text-ember uppercase tracking-widest font-bold text-sm">
+                        The Spirit of Afro Braai
+                    </span>
+
+                    <h3 class="font-display text-3xl sm:text-4xl font-bold text-cream">
+                        Celebrating African Heritage Through Food,
+                        Music & Togetherness.
+                    </h3>
+
+                    <p class="text-cream/80 leading-relaxed">
+                        Afro Braai celebrates the beauty of African culture
+                        through the timeless tradition of gathering around
+                        the fire.
+
+                        From the smoky aroma of Shisa Nyama to the sounds
+                        of African music, every gathering is an opportunity
+                        to connect, celebrate and create memories.
+                    </p>
+
+                    <p class="text-cream/75 leading-relaxed">
+                        Inspired by the spirit of Ubuntu, our culture
+                        celebrates togetherness, hospitality and the joy
+                        of sharing good food with good people.
+                    </p>
+
+                    <div class="border-l-4 border-gold pl-5 py-2">
+
+                        <p class="font-display text-xl italic text-gold">
+                            "Our Fire. Our Food. Our Culture."
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CULTURAL EXPERIENCE GALLERY -->
+            <div class="space-y-10">
+
+                <div class="text-center space-y-4">
+
+                    <span class="text-ember font-bold tracking-widest uppercase text-sm">
+                        Experience Our Heritage
+                    </span>
+
+                    <h3 class="font-display text-3xl sm:text-4xl font-bold text-cream">
+                        The Heart of <span class="text-gold">Afro Braai</span>
+                    </h3>
+
+                    <p class="text-cream/75 max-w-2xl mx-auto">
+                        Discover the food, music, traditions and shared
+                        experiences that inspire the Afro Braai atmosphere.
+                    </p>
+
+                </div>
+
+                <!-- FOUR CULTURE CARDS -->
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <!-- CULTURE CARD 1 -->
+                    <div class="group bg-charcoal border border-white/10 rounded-3xl overflow-hidden shadow-xl">
+
+                        <div class="h-56 overflow-hidden">
+
+                            <img
+                                src="images/mixed-grill.jpeg"
+                                alt="Traditional South African food"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="p-6 space-y-3">
+
+                            <i class="fa-solid fa-fire text-2xl text-ember"></i>
+
+                            <h4 class="font-display text-xl font-bold text-cream">
+                                Our Food
+                            </h4>
+
+                            <p class="text-sm text-cream/70 leading-relaxed">
+                                Celebrating South African flavours through
+                                Shisa Nyama, traditional meals and the
+                                joy of sharing food around the fire.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CULTURE CARD 2 -->
+                    <div class="group bg-charcoal border border-white/10 rounded-3xl overflow-hidden shadow-xl">
+
+                        <div class="h-56 overflow-hidden">
+
+                            <img
+                                src="images/DJ music.jpeg"
+                                alt="African music and entertainment"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="p-6 space-y-3">
+
+                            <i class="fa-solid fa-music text-2xl text-gold"></i>
+
+                            <h4 class="font-display text-xl font-bold text-cream">
+                                Our Music
+                            </h4>
+
+                            <p class="text-sm text-cream/70 leading-relaxed">
+                                From Amapiano to Afro-house and soulful
+                                African rhythms, music brings energy,
+                                connection and celebration.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CULTURE CARD 3 -->
+                    <div class="group bg-charcoal border border-white/10 rounded-3xl overflow-hidden shadow-xl">
+
+                        <div class="h-56 overflow-hidden">
+
+                            <img
+                                src="images/Our people.png"
+                                alt="People celebrating together at Afro Braai"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="p-6 space-y-3">
+
+                            <i class="fa-solid fa-people-group text-2xl text-ember"></i>
+
+                            <h4 class="font-display text-xl font-bold text-cream">
+                                Our People
+                            </h4>
+
+                            <p class="text-sm text-cream/70 leading-relaxed">
+                                Friends, families and communities coming
+                                together to celebrate life's special
+                                moments in the spirit of Ubuntu.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CULTURE CARD 4 -->
+                    <div class="group bg-charcoal border border-white/10 rounded-3xl overflow-hidden shadow-xl">
+
+                        <div class="h-56 overflow-hidden">
+
+                            <img
+                                src="images/African mask.jpeg"
+                                alt="African traditions and heritage"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="p-6 space-y-3">
+
+                            <i class="fa-solid fa-earth-africa text-2xl text-gold"></i>
+
+                            <h4 class="font-display text-xl font-bold text-cream">
+                                Our Heritage
+                            </h4>
+
+                            <p class="text-sm text-cream/70 leading-relaxed">
+                                Honouring African identity, creativity
+                                and traditions while celebrating the
+                                vibrant culture of modern South Africa.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CULTURE CLOSING MESSAGE -->
+            <div class="mt-16 text-center bg-charcoal border border-gold/25 rounded-3xl p-8 sm:p-12 space-y-5">
+
+                <i class="fa-solid fa-fire-flame-curved text-4xl text-ember"></i>
+
+                <h3 class="font-display text-2xl sm:text-4xl font-bold text-cream">
+                    More Than a Restaurant.
+                    <span class="text-gold">A Celebration of Culture.</span>
+                </h3>
+
+                <p class="text-cream/75 max-w-2xl mx-auto leading-relaxed">
+                    At Afro Braai, every flame tells a story,
+                    every meal brings people closer, and every
+                    gathering celebrates the richness of African culture.
+                </p>
+
+                <a href="#gallery"
+                    class="inline-flex items-center justify-center gap-2 bg-ember hover:bg-ember-dark text-white font-bold px-7 py-4 rounded-2xl transition ember-glow">
+
+                    <span>Explore Our Gallery</span>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- END OUR CULTURE SECTION -->
+
+    <!-- Visual Gallery Section -->
+    <section id="gallery" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div>
+                <span class="text-ember font-bold tracking-widest uppercase text-xs sm:text-sm">Visual Taste</span>
+                <h2 class="font-display text-3xl sm:text-5xl font-bold text-cream mt-2">Fire, Patio & Good Times</h2>
+            </div>
+            <a href="https://www.bing.com/images/search?q=Afro+Braai+Willows+Bloemfontein" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-amber-300 font-semibold text-sm border border-gold/30 px-5 py-3 rounded-xl bg-surface transition self-start md:self-auto">
+                <span>View More Local Photos on Bing</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </a>
+        </div>
+
+        <!-- Responsive Masonry-Style Bento Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="lg:col-span-2 lg:row-span-2 relative group rounded-3xl overflow-hidden h-80 lg:h-[460px] border border-white/10">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80" alt="Open flame shisa nyama grill" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-transparent to-transparent flex items-end p-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold">Open-Fire Grill</span>
+                        <h3 class="font-display text-2xl font-bold text-cream">Sizzling Braai Cuts</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative group rounded-3xl overflow-hidden h-56 lg:h-[222px] border border-white/10">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=700&q=80" alt="Signature Afro Sunset cocktails" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent flex items-end p-5">
+                    <p class="font-display font-bold text-cream">Signature Cocktails</p>
+                </div>
+            </div>
+
+            <div class="relative group rounded-3xl overflow-hidden h-56 lg:h-[222px] border border-white/10">
+                <img src="images/bar image.jpeg" alt="Warm string lights and courtyard ambiance" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent flex items-end p-5">
+                    <p class="font-display font-bold text-cream">Bar Area</p>
+                </div>
+            </div>
+
+            <div class="relative group rounded-3xl overflow-hidden h-56 lg:h-[222px] border border-white/10">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="Flame grilled ribs and boerewors" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent flex items-end p-5">
+                    <p class="font-display font-bold text-cream">Sticky Braai Ribs</p>
+                </div>
+            </div>
+
+            <div class="relative group rounded-3xl overflow-hidden h-56 lg:h-[222px] border border-white/10">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="Traditional sharing feast" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent flex items-end p-5">
+                    <p class="font-display font-bold text-cream">Sharing Platters</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Interactive Menu & WhatsApp Order Builder Section -->
     <section id="menu" class="py-20 sm:py-28 bg-surface/60 border-y border-white/10 px-4 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto">
@@ -451,61 +831,6 @@
                     <a href="https://wa.me/27817454838?text=Dumela%20Afro%20Braai!%20I%20would%20like%20to%20ask%20about%20a%20custom%20braai%20platter." target="_blank" rel="noopener noreferrer" class="flex-1 md:flex-none px-6 py-3.5 rounded-xl bg-whatsapp hover:bg-whatsapp-dark text-charcoal font-bold text-sm transition text-center">
                         Chat on WhatsApp
                     </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Visual Gallery Section -->
-    <section id="gallery" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-            <div>
-                <span class="text-ember font-bold tracking-widest uppercase text-xs sm:text-sm">Visual Taste</span>
-                <h2 class="font-display text-3xl sm:text-5xl font-bold text-cream mt-2">Fire, Patio & Good Times</h2>
-            </div>
-            <a href="https://www.bing.com/images/search?q=Afro+Braai+Willows+Bloemfontein" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold hover:text-amber-300 font-semibold text-sm border border-gold/30 px-5 py-3 rounded-xl bg-surface transition self-start md:self-auto">
-                <span>View More Local Photos on Bing</span>
-                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-            </a>
-        </div>
-
-        <!-- Responsive Masonry-Style Bento Grid -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div class="lg:col-span-2 lg:row-span-2 relative group rounded-3xl overflow-hidden h-80 lg:h-[460px] border border-white/10">
-                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80" alt="Open flame shisa nyama grill" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-transparent to-transparent flex items-end p-6">
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-wider text-gold">Open-Fire Grill</span>
-                        <h3 class="font-display text-2xl font-bold text-cream">Sizzling Braai Cuts</h3>
-                    </div>
-                </div>
-            </div>
-
-            <div class="relative group rounded-3xl overflow-hidden h-56 lg:h-[222px] border border-white/10">
-                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=700&q=80" alt="Signature Afro Sunset cocktails" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent flex items-end p-5">
-                    <p class="font-display font-bold text-cream">Signature Cocktails</p>
-                </div>
-            </div>
-
-            <div class="relative group rounded-3xl overflow-hidden h-56 lg:h-[222px] border border-white/10">
-                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80" alt="Warm string lights and courtyard ambiance" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent flex items-end p-5">
-                    <p class="font-display font-bold text-cream">String-Lit Canopy</p>
-                </div>
-            </div>
-
-            <div class="relative group rounded-3xl overflow-hidden h-56 lg:h-[222px] border border-white/10">
-                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="Flame grilled ribs and boerewors" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent flex items-end p-5">
-                    <p class="font-display font-bold text-cream">Sticky Braai Ribs</p>
-                </div>
-            </div>
-
-            <div class="relative group rounded-3xl overflow-hidden h-56 lg:h-[222px] border border-white/10">
-                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="Traditional sharing feast" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-transparent to-transparent flex items-end p-5">
-                    <p class="font-display font-bold text-cream">Sharing Platters</p>
                 </div>
             </div>
         </div>
@@ -924,6 +1249,7 @@
                 <h4 class="font-bold text-cream mb-4">Contact & Location</h4>
                 <ul class="space-y-2.5 text-sm text-cream/70">
                     <li><i class="fa-solid fa-location-dot text-ember mr-2"></i>80A Kellner Street, Bloemfontein, 9301</li>
+                    <li><a href="tel:+27817454838" class="hover:text-gold transition"><i class="fa-solid fa-phone text-gold mr-2"></i>+27 81 745 4838</a></li>
                     <li><a href="tel:+27817454838" class="hover:text-gold transition"><i class="fa-solid fa-phone text-gold mr-2"></i>+27 81 745 4838</a></li>
                     <li><a href="https://wa.me/27817454838" target="_blank" rel="noopener noreferrer" class="hover:text-whatsapp transition"><i class="fa-brands fa-whatsapp text-whatsapp mr-2"></i>WhatsApp Direct Chat</a></li>
                 </ul>
@@ -1787,6 +2113,32 @@
         // Initialize Default View
         renderMenu('pasta');
         updateCartUI();
+    </script>
+    <script>
+        let cultureSlideIndex = 0;
+
+        function showCultureSlide(index) {
+            const slides = document.querySelectorAll('.culture-slide');
+            const dots = document.querySelectorAll('.culture-dot');
+
+            if (!slides.length) return;
+
+            cultureSlideIndex = (index + slides.length) % slides.length;
+
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('opacity-100', i === cultureSlideIndex);
+                slide.classList.toggle('opacity-0', i !== cultureSlideIndex);
+            });
+
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('bg-gold', i === cultureSlideIndex);
+                dot.classList.toggle('bg-white/50', i !== cultureSlideIndex);
+            });
+        }
+
+        setInterval(() => {
+            showCultureSlide(cultureSlideIndex + 1);
+        }, 4000);
     </script>
 </body>
 </html>
